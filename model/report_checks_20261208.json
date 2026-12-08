@@ -1,0 +1,70 @@
+{
+  "reference_close_date": "2026-12-07",
+  "reference_close": 556000,
+  "reference_price_source": "https://markets.hankyung.com/stock/267260/chart",
+  "target_historical": 333000,
+  "price_difference_only": -0.40107913669064743,
+  "sensitivity": [
+    {
+      "wacc": 0.085,
+      "growth": 0.015,
+      "price": 369524.17277966754
+    },
+    {
+      "wacc": 0.085,
+      "growth": 0.022,
+      "price": 384399.8888836011
+    },
+    {
+      "wacc": 0.085,
+      "growth": 0.03,
+      "price": 405718.22807350906
+    },
+    {
+      "wacc": 0.09495,
+      "growth": 0.015,
+      "price": 323867.17231623305
+    },
+    {
+      "wacc": 0.09495,
+      "growth": 0.022,
+      "price": 333116.63800628675
+    },
+    {
+      "wacc": 0.09495,
+      "growth": 0.03,
+      "price": 345870.62165621016
+    },
+    {
+      "wacc": 0.105,
+      "growth": 0.015,
+      "price": 288073.23541073967
+    },
+    {
+      "wacc": 0.105,
+      "growth": 0.022,
+      "price": 293844.9046082302
+    },
+    {
+      "wacc": 0.105,
+      "growth": 0.03,
+      "price": 301546.7769388844
+    }
+  ],
+  "reverse_dcf": {
+    "equity_bn": 20011.943424,
+    "required_pv_terminal_bn": 16335.243683824501,
+    "required_2031_nopat_bn": 2177.296056341325,
+    "implied_2031_ebit_margin": 0.43230167979901296,
+    "base_2031_nopat_bn": 1108.0344,
+    "base_2031_margin": 0.22
+  },
+  "one_pctpoint_2027_margin_one_year_only_per_share": 999.8931433081176,
+  "one_hundred_billion_won_equity_per_share": 2778.340854857696,
+  "warnings": [
+    "reverse is a mechanical ceteris-paribus condition, not an actual market forecast",
+    "2026-12-07 price is for context; enterprise cash and NCI remain older estimates",
+    "current investment opinion is not updated",
+    "one-year margin sensitivity excludes future and terminal spillovers"
+  ]
+}
